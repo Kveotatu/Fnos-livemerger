@@ -15,6 +15,8 @@ Live and Recorded Video Splicing &amp; ASS Subtitle Burning —— Feiniu fnOS A
 - 📊 **任务进度实时显示**：解析 ffmpeg 输出，实时展示编码进度
 - 📁 **适配飞牛 fnOS fpk 规范**，一键打包安装，适配飞牛应用中心
 
+![UI预览](ui-preview.png "Web UI Screenshot")
+
 ## 🧰 环境要求
 
 - 设备：飞牛 fnOS NAS（x86_64 架构）
