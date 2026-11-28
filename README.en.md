@@ -23,6 +23,8 @@ offset to match its corresponding video segment.
 - **Zero third-party Python packages** — standard library only, nothing to `pip install`
 - **fpk-native** — follows the official fnOS package layout, installs from App Center
 
+![UI Preview](ui-preview.png "Web UI of Livemerger")
+
 ## Requirements
 
 | Item | Value |
