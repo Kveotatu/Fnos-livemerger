@@ -1,0 +1,14 @@
+#!/bin/bash
+# 配置回调：配置已写入环境变量后执行，这里让新配置生效（重启服务）。
+set -u
+PIDFILE="${TRIM_PKGVAR:-/tmp}/livemerger.pid"
+if [ -f "$PIDFILE" ]; then
+    PID="$(cat "$PIDFILE" 2>/dev/null)"
+    if [ -n "${PID:-}" ] && kill -0 "$PID" 2>/dev/null; then
+        kill "$PID" 2>/dev/null
+        sleep 1
+    fi
+    rm -f "$PIDFILE"
+fi
+echo "[livemerger] config_callback done"
+exit 0

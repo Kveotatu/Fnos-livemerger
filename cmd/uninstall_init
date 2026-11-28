@@ -1,0 +1,15 @@
+#!/bin/bash
+# 卸载初始化：删除文件之前先把进程停掉，否则会留下僵尸进程占着端口。
+set -u
+PIDFILE="${TRIM_PKGVAR:-/tmp}/livemerger.pid"
+if [ -f "$PIDFILE" ]; then
+    PID="$(cat "$PIDFILE" 2>/dev/null)"
+    if [ -n "${PID:-}" ] && kill -0 "$PID" 2>/dev/null; then
+        kill "$PID" 2>/dev/null
+        sleep 1
+        kill -0 "$PID" 2>/dev/null && kill -9 "$PID" 2>/dev/null
+    fi
+    rm -f "$PIDFILE"
+fi
+echo "[livemerger] uninstall_init done"
+exit 0
