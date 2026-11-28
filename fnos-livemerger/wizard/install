@@ -1,0 +1,34 @@
+[
+    {
+        "stepTitle": "安装前确认",
+        "items": [
+            {
+                "type": "tips",
+                "helpText": "本应用用于把分段的直播录播按顺序拼成完整视频，并可将 ASS 弹幕按视频时长自动偏移后烧录。服务监听 <strong>18085</strong> 端口。"
+            },
+            {
+                "type": "tips",
+                "helpText": "<strong>依赖 FFmpeg：</strong>飞牛系统自带的 ffmpeg 是转码精简版，可能缺少 libass（弹幕烧录）滤镜。若界面右上角显示「libass 缺失」，请下载完整版静态 ffmpeg，替换到 <strong>/var/apps/livemerger/target/server/bin/</strong> 下的 ffmpeg 文件（同时放一个 ffprobe 可选），再重启应用。"
+            },
+            {
+                "type": "tips",
+                "helpText": "<strong>权限说明：</strong>为直接读写你存储空间里的录播文件，本应用以 root 身份运行。若你更在意权限隔离，可把 config/privilege 改成 run-as=package 并重新打包，但需要你自己处理目录授权。"
+            },
+            {
+                "type": "tips",
+                "helpText": "本应用由第三方打包，与飞牛官方无关。"
+            },
+            {
+                "type": "switch",
+                "field": "wizard_acknowledged",
+                "label": "我已了解上述说明",
+                "rules": [
+                    {
+                        "required": true,
+                        "message": "请先确认已了解上述说明"
+                    }
+                ]
+            }
+        ]
+    }
+]
