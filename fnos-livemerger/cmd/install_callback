@@ -1,5 +1,0 @@
-#!/bin/bash
-# 安装回调：文件已就位后执行，适合做首次初始化。
-set -u
-echo "[livemerger] install_callback done"
-exit 0

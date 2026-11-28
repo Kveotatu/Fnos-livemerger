@@ -1,7 +1,0 @@
-#!/bin/bash
-# 卸载回调：文件已删除后执行。
-# 注意：TRIM_PKGVAR（var 目录）和 shares 目录在卸载时会保留，
-# 想彻底清空用户数据就手动删掉，不想丢数据就不要动。
-set -u
-echo "[livemerger] uninstall_callback done"
-exit 0

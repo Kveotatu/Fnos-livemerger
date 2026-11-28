@@ -1,5 +1,0 @@
-#!/bin/bash
-# 配置初始化：用户在应用设置页修改配置前执行。
-set -u
-echo "[livemerger] config_init done"
-exit 0

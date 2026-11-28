@@ -1,7 +1,0 @@
-#!/bin/bash
-# 升级回调：新文件已就位后执行。
-# 简单起见不在这里重启服务，交由应用中心在升级结束后统一拉起，
-# 避免脚本里依赖不固定的 cmd 目录路径。
-set -u
-echo "[livemerger] upgrade_callback done"
-exit 0

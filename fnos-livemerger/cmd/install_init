@@ -1,6 +1,0 @@
-#!/bin/bash
-# 安装初始化：文件解压前执行。这里只做准备，不做重活。
-set -u
-mkdir -p "${TRIM_PKGVAR:-/tmp}" "${TRIM_PKGTMP:-/tmp}"
-echo "[livemerger] install_init done"
-exit 0
